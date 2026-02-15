@@ -1,4 +1,4 @@
-import withCounter from "./HOC/WithCounter"
+import withCounter from "./HOC/withCounter";
 
 const clickCounter = (props) => {
     const {count, incrementCount} = props;
